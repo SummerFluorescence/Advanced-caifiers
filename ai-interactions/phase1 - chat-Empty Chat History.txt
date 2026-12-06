@@ -1,5 +1,8 @@
 ### USER
 
+AI-aided pair member:
+Siria Sadeddin
+Theresa Ugochukwu Ukwamedua-Gban
 
 ### ASSISTANT
 I have successfully received and analyzed the four lecture notes. As your AI research and programming assistant, I have mapped your project objective—investigating the input-output behavior of a ResNet model on the ISIC skin lesion dataset—directly to the theoretical foundations and visualization methods covered in your course.
