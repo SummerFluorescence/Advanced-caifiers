@@ -1,6 +1,6 @@
 # AI Reflection Midpoint: Phase I Experience
 
-**AI-aided pair:** 
+**phase: AI-aided pair:** 
 - Siria Yerlany Sadeddin Mejia (Student ID: [K12541583])
 - [Theresa Ugochukwu Ukwamedua-Gban] (Student ID: [K12039939])
 
@@ -26,3 +26,13 @@ Generative AI significantly accelerated our workflow, particularly in translatin
 
 ## 4. Conclusion
 GenAI acted as a highly capable junior developer and brainstorming partner during Phase I. It excelled at code generation and suggesting statistical approaches, but it required constant human validation to ensure the experiments remained clinically relevant and technically sound. The most valuable insights, such as the targeted blurring of the dark crust and the use of Balanced Accuracy for imbalanced lab data emerged from a collaborative dialogue where human domain knowledge guided the AI's computational capabilities.
+
+
+# AI Reflection Final: Phase II Experence
+**phase: AI-aided pair:** 
+- Shengmeng Hou (Student ID: [K12438958)
+- Daniel Buchberger (Student ID: [k0885317)
+- 
+We wanted to see which training images looked most similar to each melanoma according to the model. For each test image, we found its ten closest matches and checked their labels. For melanomas the model called nevi, 65% of the matches were nevi on average. For melanomas it got right, that figure was only 2%. We also used Grad-CAM and Integrated Gradients to see which parts of an image supported the melanoma score. Even when the model got the label wrong, both methods tended to highlight the lesion, though they often highlighted different parts of it.
+
+While preparing the slides, we asked ChatGPT to explain one of the probe plots. It saw the median scores drop in deeper layers and suggested that the model was losing information about melanoma. That sounded plausible from the boxes alone. The notebook already pointed out the problem: each layer had its own classifier, so the scores could not be compared directly. The AUROC values showed no clear layer where the signal disappeared. This was an easy mistake to miss because the scores really did go down. It was the explanation for that drop that went too far.
